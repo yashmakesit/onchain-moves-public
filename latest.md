@@ -1,170 +1,171 @@
-REPORT DATE: 2026-12-23 (IST)
+REPORT DATE: 2026-12-25 (IST)
 
-MOVES FOR GROK – 2026-12-23 (DeFiLlama + Hyperliquid + CoinGecko public APIs, pulled 08:31 IST)
-Price check (ETH / BTC / SOL): 24h: ETH +1.6%, BTC +4.1%, SOL +1.8% | 7d: ETH +8.8%, BTC +5.0%, SOL +5.7% | 30d: ETH -10.5%, BTC -21.7%, SOL -16.0%
+MOVES FOR GROK – 2026-12-25 (DeFiLlama + Hyperliquid + CoinGecko public APIs, pulled 08:32 IST)
+Price check (ETH / BTC / SOL): 24h: ETH +1.6%, BTC +4.4%, SOL +3.6% | 7d: ETH +9.7%, BTC +10.6%, SOL +10.7% | 30d: ETH -5.7%, BTC -16.8%, SOL -10.9%
 
 ## DeFi moves ($50M+)
-- Total DeFi TVL | $56.35B → $59.34B (7d) | 1d +1.6% / 7d +5.3% / 30d -14.2% | below threshold | possibly price-driven (ETH +8.8% same period) | https://defillama.com
-- Sky Lending (CDP) | TVL | $2.83B → $4.33B (30d) | 1d +0.3% / 7d +6.2% / 30d +52.9% | likely real flow (ETH -10.5%, own token +6.5% same period) | turned up today (1st day) | also flagged 3 of last 7 days (first 2026-12-20) | https://defillama.com/protocol/sky-lending
-- Spark Savings (Yield) | TVL | $984.6M → $1.42B (30d) | 1d -0.6% / 7d +0.6% / 30d +44.6% | likely real flow (ETH -10.5%, own token +21.1% same period) | up 2 days in a row | also flagged 3 of last 7 days (first 2026-12-20) | https://defillama.com/protocol/spark-savings
-- Stellar DeFi Hub (Farm) | TVL | $46.4M → $190.6M (30d) | 1d +0.4% / 7d +30.0% / 30d +311.0% | likely real flow (ETH -10.5% same period) | up 9 days in a row | also flagged 7 of last 7 days (first 2026-12-16) | https://defillama.com/protocol/stellar-defi-hub
-- Galaxy Curation (Risk Curators) | TVL | $128.6M → $308.9M (30d) | 1d -0.0% / 7d +2.3% / 30d +140.2% | likely real flow (ETH -10.5% same period) | also flagged 7 of last 7 days (first 2026-12-16) | https://defillama.com/protocol/galaxy-curation
-- Defi Saver Asset Management (CDP Manager) | TVL | $218.3M → $424.7M (30d) | 1d +2.4% / 7d +9.6% / 30d +94.6% | likely real flow (ETH -10.5% same period) | turned up today (1st day) | also flagged 7 of last 7 days (first 2026-12-16) | https://defillama.com/protocol/defi-saver-asset-management
-- Sanctum Validator LSTs (Liquid Staking) | TVL | $1.30B → $767.0M (30d) | 1d +2.3% / 7d +9.3% / 30d -41.0% | possibly price-driven (own token -33.6% same period) | turned up today (1st day) | also flagged 7 of last 7 days (first 2026-12-16) | https://defillama.com/protocol/sanctum-validator-lsts
-- Pendle V2 (Yield) | TVL | $908.3M → $449.4M (30d) | 1d +0.4% / 7d -11.4% / 30d -50.5% | likely real flow (ETH -10.5%, own token -27.1% same period) | turned up today (1st day) | also flagged 7 of last 7 days (first 2026-12-16) | https://defillama.com/protocol/pendle-v2
-- Marinade Select (Staking Pool) | TVL | $57.1M → $79.5M (24h) | 1d +39.4% / 7d +46.1% / 30d +13.3% | likely real flow (SOL +1.8%, own token +2.7% same period) | turned up today (1st day) | NEW alert | https://defillama.com/protocol/marinade-select
-- Babylon Protocol (Restaking) | TVL | $2.54B → $141.7M (30d) | 1d -12.7% / 7d -23.4% / 30d -94.4% | likely real flow (BTC -21.7%, own token -39.5% same period) | down 3 days in a row | also flagged 7 of last 7 days (first 2026-12-16) | https://defillama.com/protocol/babylon-protocol
-- PumpSwap (Dexs) | TVL | $175.8M → $217.4M (7d) | 1d +6.8% / 7d +23.7% / 30d -10.5% | likely real flow (SOL +5.7%, own token +7.0% same period) | turned up today (1st day) | also flagged 3 of last 7 days (first 2026-12-17) | https://defillama.com/protocol/pumpswap
-- Lombard LBTC (Restaked BTC) | TVL | $392.8M → $210.1M (30d) | 1d +4.3% / 7d -6.2% / 30d -46.5% | likely real flow (ETH -10.5%, own token -10.7% same period) | turned up today (1st day) | also flagged 7 of last 7 days (first 2026-12-16) | https://defillama.com/protocol/lombard-lbtc
-- Re7 Labs (Risk Curators) | TVL | $42.1M → $78.7M (30d) | 1d +0.7% / 7d +14.4% / 30d +87.1% | likely real flow (ETH -10.5% same period) | up 6 days in a row | also flagged 2 of last 7 days (first 2026-12-21) | https://defillama.com/protocol/re7-labs
-- Lighter LLP (Derivatives) | TVL | $80.5M → $118.2M (30d) | 1d +2.1% / 7d +4.1% / 30d +46.9% | likely real flow (ETH -10.5%, own token -2.8% same period) | turned up today (1st day) | also flagged 6 of last 7 days (first 2026-12-16) | https://defillama.com/protocol/lighter-llp
-- tBTC (Decentralized BTC) | TVL | $220.3M → $131.3M (30d) | 1d +3.1% / 7d -1.5% / 30d -40.4% | likely real flow (ETH -10.5%, own token -9.1% same period) | turned up today (1st day) | also flagged 4 of last 7 days (first 2026-12-16) | https://defillama.com/protocol/tbtc
+- Total DeFi TVL | $57.90B → $60.86B (7d) | 1d +2.0% / 7d +5.1% / 30d -10.1% | below threshold | possibly price-driven (ETH +9.7% same period) | https://defillama.com
+- Sky Lending (CDP) | TVL | $2.92B → $4.37B (30d) | 1d +0.9% / 7d +3.3% / 30d +49.5% | likely real flow (ETH -5.7%, own token +6.5% same period) | turned up today (1st day) | also flagged 4 of last 7 days (first 2026-12-20) | https://defillama.com/protocol/sky-lending
+- Maple (Lending) | TVL | $1.50B → $1.81B (7d) | 1d +2.1% / 7d +20.5% / 30d -6.6% | likely real flow (ETH +9.7%, own token +4.5% same period) | turned up today (1st day) | also flagged 1 of last 7 days (first 2026-12-17) | https://defillama.com/protocol/maple
+- Spark Savings (Yield) | TVL | $945.7M → $1.39B (30d) | 1d -0.5% / 7d -0.9% / 30d +47.3% | possibly price-driven (own token +33.5% same period) | down 2 days in a row | also flagged 4 of last 7 days (first 2026-12-20) | https://defillama.com/protocol/spark-savings
+- Figure Markets Prime (Lending) | TVL | $8.9M → $54.6M (7d) | 1d -24.7% / 7d +514.7% / 30d -42.5% | likely real flow (ETH +9.7% same period) | turned down today (1st day) | also flagged 5 of last 7 days (first 2026-12-17) | https://defillama.com/protocol/figure-markets-prime
+- Defi Saver Asset Management (CDP Manager) | TVL | $215.1M → $443.2M (30d) | 1d +3.1% / 7d +8.7% / 30d +106.1% | likely real flow (ETH -5.7% same period) | turned up today (1st day) | also flagged 7 of last 7 days (first 2026-12-17) | https://defillama.com/protocol/defi-saver-asset-management
+- Aave V4 (Lending) | TVL | $735.5M → $1.04B (30d) | 1d +2.7% / 7d +8.9% / 30d +40.7% | likely real flow (ETH -5.7%, own token +1.0% same period) | up 4 days in a row | NEW alert | https://defillama.com/protocol/aave-v4
+- Galaxy Curation (Risk Curators) | TVL | $141.0M → $308.3M (30d) | 1d +0.0% / 7d -0.7% / 30d +118.6% | likely real flow (ETH -5.7% same period) | also flagged 7 of last 7 days (first 2026-12-17) | https://defillama.com/protocol/galaxy-curation
+- Stellar DeFi Hub (Farm) | TVL | $61.9M → $184.3M (30d) | 1d -6.0% / 7d +2.5% / 30d +197.7% | likely real flow (ETH -5.7% same period) | turned down today (1st day) | also flagged 7 of last 7 days (first 2026-12-17) | https://defillama.com/protocol/stellar-defi-hub
+- Pendle V2 (Yield) | TVL | $894.0M → $459.4M (30d) | 1d -0.2% / 7d +2.8% / 30d -48.6% | likely real flow (ETH -5.7%, own token -23.8% same period) | turned down today (1st day) | also flagged 7 of last 7 days (first 2026-12-17) | https://defillama.com/protocol/pendle-v2
+- Figure Markets Exchange (OTC Marketplace) | TVL | $143.9M → $213.6M (7d) | 1d +6.5% / 7d +48.4% / 30d +81.2% | likely real flow (ETH +9.7% same period) | up 2 days in a row | also flagged 3 of last 7 days (first 2026-12-17) | https://defillama.com/protocol/figure-markets-exchange
+- Marinade Select (Staking Pool) | TVL | $56.1M → $95.1M (7d) | 1d +4.4% / 7d +69.5% / 30d +37.2% | likely real flow (SOL +10.7%, own token +7.2% same period) | up 3 days in a row | also flagged 1 of last 7 days (first 2026-12-23) | https://defillama.com/protocol/marinade-select
+- Lombard LBTC (Restaked BTC) | TVL | $211.3M → $190.4M (24h) | 1d -9.9% / 7d -5.4% / 30d -47.7% | likely real flow (ETH +1.6%, own token +0.4% same period) | turned down today (1st day) | also flagged 7 of last 7 days (first 2026-12-17) | https://defillama.com/protocol/lombard-lbtc
+- Re7 Labs (Risk Curators) | TVL | $40.9M → $85.2M (30d) | 1d +3.5% / 7d +22.2% / 30d +108.6% | likely real flow (ETH -5.7% same period) | up 8 days in a row | also flagged 3 of last 7 days (first 2026-12-21) | https://defillama.com/protocol/re7-labs
+- Babylon Protocol (Restaking) | TVL | $187.2M → $80.8M (7d) | 1d +4.9% / 7d -56.8% / 30d -96.7% | likely real flow (BTC +10.6%, own token +6.3% same period) | down 5 days in a row | also flagged 7 of last 7 days (first 2026-12-17) | https://defillama.com/protocol/babylon-protocol
 
 ## RWA moves
-- RWA category total (DeFiLlama TVL, 42 protocols) | $2.22B → $2.20B (7d) | 1d +0.3% / 7d -1.2% / 30d -8.4% | below threshold | https://defillama.com/protocols/RWA
-- Re (RWA) | TVL | $444.7M → $266.2M (30d) | 1d -0.0% / 7d -1.1% / 30d -40.1% | likely real flow (RWA assets are mostly not price-volatile) | also flagged 7 of last 7 days (first 2026-12-16) | https://defillama.com/protocol/re
+- RWA category total (DeFiLlama TVL, 42 protocols) | $2.22B → $2.24B (7d) | 1d +0.4% / 7d +1.0% / 30d -7.1% | below threshold | https://defillama.com/protocols/RWA
+- Re (RWA) | TVL | $444.1M → $259.2M (30d) | 1d -1.0% / 7d -3.7% / 30d -41.6% | likely real flow (RWA assets are mostly not price-volatile) | down 2 days in a row | also flagged 7 of last 7 days (first 2026-12-17) | https://defillama.com/protocol/re
 
 ## Small caps ($1M–$50M, max 5)
-- Meteora DLMM Pro (Dexs) | TVL | $646K → $1.9M (7d) | 1d -21.1% / 7d +192.8% / 30d n/a | likely real flow (SOL +5.7%, own token +3.9% same period) | down 2 days in a row | also flagged 4 of last 7 days (first 2026-12-19) | https://defillama.com/protocol/meteora-dlmm-pro
-- Figure Markets Prime (Lending) | TVL | $11.3M → $28.0M (7d) | 1d -8.1% / 7d +147.2% / 30d -68.5% | likely real flow (ETH +8.8% same period) | down 3 days in a row | also flagged 4 of last 7 days (first 2026-12-17) | https://defillama.com/protocol/figure-markets-prime
-- JustLend V2 (Lending) | TVL | $2.0M → $4.8M (24h) | 1d +137.6% / 7d +138.1% / 30d +154.4% | likely real flow (ETH +1.6%, own token +3.4% same period) | turned up today (1st day) | NEW alert | https://defillama.com/protocol/justlend-v2
-- Maya Protocol (Cross Chain Bridge) | TVL | $3.4M → $7.7M (7d) | 1d +13.3% / 7d +128.2% / 30d +79.4% | likely real flow (ETH +8.8%, own token +2.5% same period) | up 2 days in a row | also flagged 1 of last 7 days (first 2026-12-22) | https://defillama.com/protocol/maya-protocol
-- BDEX V2 (Dexs) | TVL | $759K → $7.0M (30d) | 1d +0.0% / 7d +110.8% / 30d +816.5% | likely real flow (ETH -10.5% same period) | also flagged 1 of last 7 days (first 2026-12-22) | https://defillama.com/protocol/bdex-v2
+- Chainflip AMM (Dexs) | TVL | $151K → $2.4M (7d) | 1d +2.5% / 7d +1490.8% / 30d -73.9% | likely real flow (ETH +9.7%, own token -0.8% same period) | up 4 days in a row | also flagged 1 of last 7 days (first 2026-12-22) | https://defillama.com/protocol/chainflip-amm
+- Avalon Finance (Lending) | TVL | $401K → $1.4M (7d) | 1d +0.0% / 7d +260.7% / 30d +74.7% | likely real flow (ETH +9.7%, own token +3.5% same period) | turned up today (1st day) | also flagged 2 of last 7 days (first 2026-12-20) | https://defillama.com/protocol/avalon-finance
+- Maya Protocol (Cross Chain Bridge) | TVL | $3.6M → $8.1M (7d) | 1d +9.6% / 7d +129.0% / 30d +97.5% | likely real flow (ETH +9.7%, own token +11.5% same period) | turned up today (1st day) | also flagged 2 of last 7 days (first 2026-12-22) | https://defillama.com/protocol/maya-protocol
+- BDEX V2 (Dexs) | TVL | $759K → $7.0M (30d) | 1d +0.2% / 7d +111.3% / 30d +821.1% | likely real flow (ETH -5.7% same period) | also flagged 2 of last 7 days (first 2026-12-22) | https://defillama.com/protocol/bdex-v2
+- Mento V2 (Algo-Stables) | TVL | $2.0M → $3.9M (7d) | 1d +2.4% / 7d +98.0% / 30d -44.8% | likely real flow (ETH +9.7% same period) | up 3 days in a row | NEW alert | https://defillama.com/protocol/mento-v2
 
 ## Category moves (RWA always shown; others $500M+ with 10%+ in 7d or 25%+ in 30d)
-- RWA category | TVL | $2.23B → $2.20B (7d) | 1d +0.2% / 7d -1.3% / 30d -8.5% | up 2 days in a row | https://defillama.com/protocols/RWA | below threshold
-- CDP category | TVL | $5.43B → $5.73B (7d) | 1d +0.3% / 7d +5.4% / 30d +27.8% | turned up today (1st day) | https://defillama.com/protocols/CDP | also flagged 3 of last 7 days (first 2026-12-20)
-- Restaking category | TVL | $3.22B → $3.46B (7d) | 1d +1.1% / 7d +7.5% / 30d -51.1% | turned up today (1st day) | https://defillama.com/protocols/Restaking | also flagged 7 of last 7 days (first 2026-12-16)
-- Liquid Restaking category | TVL | $540.3M → $564.1M (7d) | 1d +1.6% / 7d +4.4% / 30d -30.1% | turned up today (1st day) | https://defillama.com/protocols/Liquid%20Restaking | also flagged 7 of last 7 days (first 2026-12-16)
-- Privacy category | TVL | $567.5M → $555.6M (7d) | 1d -0.0% / 7d -2.1% / 30d -28.2% | no streak | https://defillama.com/protocols/Privacy | also flagged 6 of last 7 days (first 2026-12-16)
+- RWA category | TVL | $2.22B → $2.25B (7d) | 1d +0.4% / 7d +1.0% / 30d -7.2% | up 4 days in a row | https://defillama.com/protocols/RWA | below threshold
+- CDP category | TVL | $5.60B → $5.79B (7d) | 1d +1.3% / 7d +3.4% / 30d +26.3% | turned up today (1st day) | https://defillama.com/protocols/CDP | also flagged 4 of last 7 days (first 2026-12-20)
+- Restaking category | TVL | $3.36B → $3.49B (7d) | 1d +2.4% / 7d +4.1% / 30d -49.3% | turned up today (1st day) | https://defillama.com/protocols/Restaking | also flagged 7 of last 7 days (first 2026-12-17)
+- Liquid Restaking category | TVL | $543.3M → $582.4M (7d) | 1d +2.8% / 7d +7.2% / 30d -25.6% | turned up today (1st day) | https://defillama.com/protocols/Liquid%20Restaking | also flagged 7 of last 7 days (first 2026-12-17)
+- Privacy category | TVL | $567.3M → $544.1M (7d) | 1d +1.4% / 7d -4.1% / 30d -28.0% | turned up today (1st day) | https://defillama.com/protocols/Privacy | also flagged 6 of last 7 days (first 2026-12-17)
 
 ## Stablecoins
-- Total USD stablecoin supply | $281.76B → $280.50B (7d) | 1d +0.2% / 7d -0.4% / 30d -0.8% | below threshold | https://defillama.com/stablecoins
-- EUR CoinVertible (EURCV) | supply | $181.8M → $713.5M (7d) | 1d +0.2% / 7d +292.5% / 30d +296.7% | real flow (mint/redeem) | https://defillama.com/stablecoin/societe-generale-forge-eurcv
-- Open USD (OUSD) | supply | $1.51B → $1.52B (7d) | 1d +0.1% / 7d +0.8% / 30d +55.2% | real flow (mint/redeem) | NOTE: move happened 1-4 weeks ago, not this week | https://defillama.com/stablecoin/open-usd
-- SoFiUSD (SOFID) | supply | $710.5M → $714.1M (7d) | 1d +0.1% / 7d +0.5% / 30d +86.7% | real flow (mint/redeem) | NOTE: move happened 1-4 weeks ago, not this week | https://defillama.com/stablecoin/sofiusd
-- ARQ USDs (USDS) | supply | $277.3M → $277.6M (7d) | 1d +0.1% / 7d +0.1% / 30d +356.9% | real flow (mint/redeem) | NOTE: move happened 1-4 weeks ago, not this week | https://defillama.com/stablecoin/arq-usds
-- Agora Dollar (AUSD) | supply | $159.3M → $114.8M (7d) | 1d -3.4% / 7d -28.0% / 30d -31.5% | real flow (mint/redeem) | https://defillama.com/stablecoin/agora-dollar
-- AP USDA (USDA) | supply | $73.7M → $39.3M (7d) | 1d -46.6% / 7d -46.6% / 30d -46.6% | real flow (mint/redeem) | https://defillama.com/stablecoin/usda-3
-- USD.AI (USDai) | supply | $96.9M → $65.7M (7d) | 1d +0.0% / 7d -32.2% / 30d -58.5% | real flow (mint/redeem) | https://defillama.com/stablecoin/usdai
+- Total USD stablecoin supply | $281.32B → $280.77B (7d) | 1d +0.5% / 7d -0.2% / 30d -0.7% | below threshold | https://defillama.com/stablecoins
+- Sky Dollar (USDS) | supply | $4.41B → $4.53B (7d) | 1d +0.6% / 7d +2.6% / 30d +43.3% | real flow (mint/redeem) | NOTE: move happened 1-4 weeks ago, not this week | https://defillama.com/stablecoin/usds
+- EUR CoinVertible (EURCV) | supply | $713.7M → $715.7M (7d) | 1d +0.2% / 7d +0.3% / 30d +299.7% | real flow (mint/redeem) | NOTE: move happened 1-4 weeks ago, not this week | https://defillama.com/stablecoin/societe-generale-forge-eurcv
+- YLDS (YLDS) | supply | $168.4M → $302.3M (7d) | 1d -9.0% / 7d +79.5% / 30d -21.0% | real flow (mint/redeem) | https://defillama.com/stablecoin/ylds
+- Open USD (OUSD) | supply | $1.51B → $1.53B (7d) | 1d +0.4% / 7d +1.5% / 30d +53.0% | real flow (mint/redeem) | NOTE: move happened 1-4 weeks ago, not this week | https://defillama.com/stablecoin/open-usd
+- ARQ USDs (USDS) | supply | $277.3M → $277.8M (7d) | 1d +0.1% / 7d +0.2% / 30d +357.3% | real flow (mint/redeem) | NOTE: move happened 1-4 weeks ago, not this week | https://defillama.com/stablecoin/arq-usds
+- SoFiUSD (SOFID) | supply | $708.6M → $759.0M (7d) | 1d -0.9% / 7d +7.1% / 30d +100.2% | real flow (mint/redeem) | https://defillama.com/stablecoin/sofiusd
+- GHO (GHO) | supply | $310.5M → $266.5M (7d) | 1d -14.3% / 7d -14.2% / 30d +6.8% | real flow (mint/redeem) | https://defillama.com/stablecoin/gho
+- AP USDA (USDA) | supply | $74.1M → $36.9M (7d) | 1d +0.0% / 7d -50.2% / 30d -50.2% | real flow (mint/redeem) | https://defillama.com/stablecoin/usda-3
+- USD.AI (USDai) | supply | $96.3M → $61.1M (7d) | 1d -8.5% / 7d -36.5% / 30d -61.7% | real flow (mint/redeem) | https://defillama.com/stablecoin/usdai
 - Lista USD (LISUSD) | supply | $74.2M → $54.2M (7d) | 1d +0.0% / 7d -26.9% / 30d -26.9% | real flow (mint/redeem) | https://defillama.com/stablecoin/helio-protocol-hay
-- sUSD (SUSD) | supply | $52.4M → $69.8M (7d) | 1d +0.1% / 7d +33.2% / 30d +33.2% | real flow (mint/redeem) | https://defillama.com/stablecoin/nusd
-- YLDS (YLDS) | supply | $184.0M → $196.6M (7d) | 1d -2.4% / 7d +6.8% / 30d -50.2% | real flow (mint/redeem) | https://defillama.com/stablecoin/ylds
 - US Permissionless Dollar (USPD) supply $358K → $98.9M in 7d: likely new launch or data glitch, check before using
 
 ## Stablecoin depegs ($50M+, below $0.99 or above $1.01)
-- apxUSD (apxUSD) trading at $0.9687 | supply $250.5M | verify the price on CoinGecko before posting | https://defillama.com/stablecoin/apxusd
+- apxUSD (apxUSD) trading at $0.9823 | supply $254.0M | verify the price on CoinGecko before posting | https://defillama.com/stablecoin/apxusd
+- Cygnus Finance Global USD (cgUSD) trading at $0.9733 | supply $74.2M | verify the price on CoinGecko before posting | https://defillama.com/stablecoin/cygnus-finance-global-usd
 
 ## Chains and money moving between chains
-- Stable chain | TVL | $341.2M → $397.5M (7d) | 1d +1.8% / 7d +16.5% / 30d +302.2% | likely real flow (ETH +8.8% same period) | up 2 days in a row | also flagged 7 of last 7 days (first 2026-12-16) | https://defillama.com/chain/Stable
-- Bitcoin chain | TVL | $520.3M → $489.8M (7d) | 1d -5.6% / 7d -5.9% / 30d -84.0% | likely real flow (BTC +5.0% same period) | down 3 days in a row | also flagged 7 of last 7 days (first 2026-12-16) | https://defillama.com/chain/Bitcoin
-- X Layer chain | TVL | $230.3M → $246.4M (7d) | 1d +5.4% / 7d +7.0% / 30d +47.8% | possibly price-driven (ETH +8.8% same period) | up 2 days in a row | also flagged 7 of last 7 days (first 2026-12-16) | https://defillama.com/chain/X%20Layer
-- Stablecoin supply growth by chain (7d): Ethereum $671.6M (+0.5%); Base $133.3M (+2.7%); Hyperliquid L1 $69.7M (+1.2%)
-- Stablecoin supply decline by chain (7d): Tron $-1.88B (-2.0%); Solana $-311.5M (-2.4%); Arbitrum $-249.1M (-7.3%)
+- Stable chain | TVL | $381.3M → $406.9M (7d) | 1d +2.1% / 7d +6.7% / 30d +204.7% | possibly price-driven (ETH +9.7% same period) | turned up today (1st day) | also flagged 7 of last 7 days (first 2026-12-17) | https://defillama.com/chain/Stable
+- Bitcoin chain | TVL | $529.6M → $446.9M (7d) | 1d +2.7% / 7d -15.6% / 30d -84.6% | likely real flow (BTC +10.6% same period) | turned up today (1st day) | also flagged 7 of last 7 days (first 2026-12-17) | https://defillama.com/chain/Bitcoin
+- Provenance chain | TVL | $143.9M → $213.6M (7d) | 1d +6.7% / 7d +48.4% / 30d +81.2% | likely real flow (ETH +9.7% same period) | up 2 days in a row | NEW alert | https://defillama.com/chain/Provenance
+- X Layer chain | TVL | $236.7M → $266.5M (7d) | 1d -0.4% / 7d +12.6% / 30d +54.4% | possibly price-driven (ETH +9.7% same period) | turned down today (1st day) | also flagged 7 of last 7 days (first 2026-12-17) | https://defillama.com/chain/X%20Layer
+- Stablecoin supply growth by chain (7d): Base $115.2M (+2.3%); Hyperliquid L1 $60.8M (+1.1%); Avalanche $28.6M (+3.1%)
+- Stablecoin supply decline by chain (7d): Tron $-1.17B (-1.3%); Polygon $-261.4M (-8.2%); Solana $-218.7M (-1.7%)
 
 ## DEX volume
-- Total DEX volume | last settled day $5.51B vs 7d avg $5.90B (0.93x) | below threshold
-- Uniswap V2 | volume | last settled day $7.7M vs 7d avg $40.8M (0.19x) | latest 24h $151.1M | https://defillama.com/protocol/uniswap-v2
-- FermiSwap | volume | last settled day $13.3M vs 7d avg $32.5M (0.41x) | latest 24h $17.7M | https://defillama.com/protocol/fermiswap
-- Rhea Dex | volume | last settled day $3.6M vs 7d avg $20.2M (0.18x) | latest 24h $7.7M | https://defillama.com/protocol/rhea-dex
-- Balancer V2 | volume | last settled day $16.7M vs 7d avg $3.5M (4.81x) | latest 24h $460K | https://defillama.com/protocol/balancer-v2
-- Pendle V2 | volume | last settled day $17.0M vs 7d avg $7.6M (2.25x) | latest 24h $8.7M | https://defillama.com/protocol/pendle-v2
-- SUNSwap V2 | volume | last settled day $8.5M vs 7d avg $2.5M (3.44x) | latest 24h $1.7M | https://defillama.com/protocol/sunswap-v2
+- Total DEX volume | last settled day $5.95B vs 7d avg $5.73B (1.04x) | below threshold
+- Uniswap V2 | volume | last settled day $9.2M vs 7d avg $29.4M (0.31x) | latest 24h $9.4M | https://defillama.com/protocol/uniswap-v2
+- Rhea Dex | volume | last settled day $5.5M vs 7d avg $14.1M (0.39x) | latest 24h $4.1M | https://defillama.com/protocol/rhea-dex
+- HERMES | volume | last settled day $9.3M vs 7d avg $3.3M (2.84x) | latest 24h $4.7M | https://defillama.com/protocol/hermes
+- FermiSwap | volume | last settled day $4.5M vs 7d avg $9.8M (0.46x) | latest 24h $0 | https://defillama.com/protocol/fermiswap
+- Tokenlon AMM | volume | last settled day $1.5M vs 7d avg $5.1M (0.29x) | latest 24h $10.1M | https://defillama.com/protocol/tokenlon-amm
+- Kuru CLOB | volume | last settled day $1.3M vs 7d avg $4.9M (0.27x) | latest 24h $1.0M | https://defillama.com/protocol/kuru-clob
 
 ## Fees and revenue
-- Total fees | last settled day $58.8M vs 7d avg $60.7M (0.97x) | below threshold
-- Titan Builder | fees | last settled day $140K vs 7d avg $859K (0.16x) | latest 24h $208K | https://defillama.com/protocol/titan-builder
-- Upshift | fees | last settled day $983K vs 7d avg $350K (2.81x) | latest 24h $287K | https://defillama.com/protocol/upshift
-- Ethena USDe | fees | last settled day $70 vs 7d avg $627K (0.00x) | latest 24h $41K | CHECK: may be late/missing data, not a real drop | https://defillama.com/protocol/ethena-usde
-- Circle USYC | fees | last settled day $854K vs 7d avg $285K (3.00x) | latest 24h $285K | https://defillama.com/protocol/circle-usyc
-- Rabby Wallet | fees | last settled day $608K vs 7d avg $90K (6.76x) | latest 24h $7K | https://defillama.com/protocol/rabby-wallet
-- Centrifuge Protocol | fees | last settled day $344K vs 7d avg $91K (3.77x) | latest 24h $53K | https://defillama.com/protocol/centrifuge-protocol
-- Total revenue | last settled day $34.5M vs 7d avg $35.2M (0.98x) | below threshold
-- Rabby Wallet | revenue | last settled day $608K vs 7d avg $90K (6.76x) | latest 24h $7K | https://defillama.com/protocol/rabby-wallet
-- Aave V3 | revenue | last settled day $121K vs 7d avg $409K (0.30x) | latest 24h $1.3M | https://defillama.com/protocol/aave-v3
-- Papertrade | revenue | last settled day $45K vs 7d avg $177K (0.25x) | latest 24h $59K | https://defillama.com/protocol/papertrade
-- Curve DEX | revenue | last settled day $133K vs 7d avg $63K (2.11x) | latest 24h $133K | https://defillama.com/protocol/curve-dex
-- Titan Builder | revenue | last settled day $65K vs 7d avg $130K (0.50x) | latest 24h $83K | https://defillama.com/protocol/titan-builder
-- Circle USYC | revenue | last settled day $85K vs 7d avg $28K (3.00x) | latest 24h $29K | https://defillama.com/protocol/circle-usyc
+- Total fees | last settled day $56.8M vs 7d avg $59.6M (0.95x) | below threshold
+- Ethena USDe | fees | last settled day $40K vs 7d avg $665K (0.06x) | latest 24h $4.6M | CHECK: may be late/missing data, not a real drop | https://defillama.com/protocol/ethena-usde
+- Titan Builder | fees | last settled day $213K vs 7d avg $681K (0.31x) | latest 24h $167K | https://defillama.com/protocol/titan-builder
+- Upshift | fees | last settled day $68K vs 7d avg $306K (0.22x) | latest 24h $79K | https://defillama.com/protocol/upshift
+- Midas RWA | fees | last settled day $14K vs 7d avg $251K (0.06x) | latest 24h $1.6M | CHECK: may be late/missing data, not a real drop | https://defillama.com/protocol/midas-rwa
+- Saturn | fees | last settled day $56K vs 7d avg $203K (0.28x) | latest 24h $116K | https://defillama.com/protocol/saturn
+- NEAR Intents | fees | last settled day $65K vs 7d avg $163K (0.40x) | latest 24h $4K | https://defillama.com/protocol/near-intents
+- Total revenue | last settled day $34.2M vs 7d avg $34.7M (0.99x) | below threshold
+- Aave V3 | revenue | last settled day $122K vs 7d avg $312K (0.39x) | latest 24h $238K | https://defillama.com/protocol/aave-v3
+- Rabby Wallet | revenue | last settled day $4K vs 7d avg $90K (0.04x) | latest 24h $4K | CHECK: may be late/missing data, not a real drop | https://defillama.com/protocol/rabby-wallet
+- Curve DEX | revenue | last settled day $125K vs 7d avg $43K (2.92x) | latest 24h $11K | https://defillama.com/protocol/curve-dex
+- Defi Saver Asset Management | revenue | last settled day $58K vs 7d avg $26K (2.21x) | latest 24h $35K | https://defillama.com/protocol/defi-saver-asset-management
+- Ave.ai | revenue | last settled day $1K vs 7d avg $26K (0.05x) | latest 24h $36K | CHECK: may be late/missing data, not a real drop | https://defillama.com/protocol/ave.ai
+- OKX Swap | revenue | last settled day $21K vs 7d avg $45K (0.47x) | latest 24h $20K | https://defillama.com/protocol/okx-swap
 
 ## Fees vs token price (30d, opposite directions)
-- Aave V3 | fees last 30d $80.1M vs prior 30d $43.0M (+86.2%) | token price 30d -5.7% | https://defillama.com/protocol/aave-v3
-- NEAR Intents | fees last 30d $10.9M vs prior 30d $7.5M (+45.7%) | token price 30d -26.6% | https://defillama.com/protocol/near-intents
-- Spark Liquidity Layer | fees last 30d $8.1M vs prior 30d $12.7M (-36.4%) | token price 30d +21.4% | https://defillama.com/protocol/spark-liquidity-layer
-- PumpSwap | fees last 30d $38.9M vs prior 30d $65.6M (-40.7%) | token price 30d +0.2% | https://defillama.com/protocol/pumpswap
+- PumpSwap | fees last 30d $38.4M vs prior 30d $63.3M (-39.3%) | token price 30d +33.4% | https://defillama.com/protocol/pumpswap
+- Spark Liquidity Layer | fees last 30d $8.3M vs prior 30d $12.5M (-33.7%) | token price 30d +33.5% | https://defillama.com/protocol/spark-liquidity-layer
+- NEAR Intents | fees last 30d $10.7M vs prior 30d $7.9M (+35.8%) | token price 30d -20.0% | https://defillama.com/protocol/near-intents
+- Raydium AMM | fees last 30d $5.7M vs prior 30d $8.7M (-34.7%) | token price 30d +8.3% | https://defillama.com/protocol/raydium-amm
 
 ## Hyperliquid perps and HIP-3 markets
-- Hyperliquid 24h volume / open interest: main $8.16B / $6.03B; xyz $2.80B / $4.17B; io $52.7M / $70.0M; para $5.5M / $9.2M
-- ZEC (main) | perp volume | 24h $1.20B vs 7d avg $267.6M (4.49x) | OI $316.3M | https://app.hyperliquid.xyz/trade/ZEC
-- xyz:CL (xyz) | perp volume | 24h $69.9M vs 7d avg $33.8M (2.07x) | OI $96.8M | https://app.hyperliquid.xyz/trade/xyz:CL
-- NEAR (main) | perp volume | 24h $64.5M vs 7d avg $28.4M (2.27x) | OI $64.1M | https://app.hyperliquid.xyz/trade/NEAR
-- PUMP (main) | perp volume | 24h $37.9M vs 7d avg $13.8M (2.74x) | OI $46.4M | https://app.hyperliquid.xyz/trade/PUMP
-- STRK (main) | perp volume | 24h $34.5M vs 7d avg $13.6M (2.54x) | OI $21.6M | https://app.hyperliquid.xyz/trade/STRK
-- PURR (main) | funding +375% annualized | OI $9.5M | longs paying shorts
-- xyz:BB (xyz) | funding -108% annualized | OI $6.4M | shorts paying longs
-- xyz:PURRDAT (xyz) | funding -86% annualized | OI $17.2M | shorts paying longs
-- AERO (main) | funding -75% annualized | OI $6.2M | shorts paying longs
-- xyz:STRC (xyz) | funding -74% annualized | OI $15.5M | shorts paying longs
-- Largest HIP-3 markets by OI: xyz:XYZ100 $616.5M; xyz:ANT $568.7M; xyz:SP500 $460.4M; xyz:NVDA $330.7M; xyz:GOOGL $250.4M
+- Hyperliquid 24h volume / open interest: main $4.82B / $6.40B; xyz $1.78B / $4.54B; io $41.6M / $72.5M; para $7.7M / $9.9M
+- xyz:SKHX (xyz) | perp volume | 24h $35.4M vs 7d avg $92.2M (0.38x) | OI $180.3M | https://app.hyperliquid.xyz/trade/xyz:SKHX
+- xyz:MU (xyz) | perp volume | 24h $29.6M vs 7d avg $59.8M (0.49x) | OI $78.5M | https://app.hyperliquid.xyz/trade/xyz:MU
+- PUMP (main) | perp volume | 24h $51.6M vs 7d avg $22.2M (2.32x) | OI $78.6M | https://app.hyperliquid.xyz/trade/PUMP
+- XTEN (main) | funding +446% annualized | OI $9.1M | longs paying shorts
+- xyz:MINIMAX (xyz) | funding -246% annualized | OI $5.1M | shorts paying longs
+- xyz:MSTR (xyz) | funding -223% annualized | OI $33.2M | shorts paying longs
+- xyz:CRCL (xyz) | funding -141% annualized | OI $55.1M | shorts paying longs
+- xyz:COIN (xyz) | funding -118% annualized | OI $8.7M | shorts paying longs
+- Largest HIP-3 markets by OI: xyz:XYZ100 $718.1M; xyz:ANT $715.4M; xyz:SP500 $516.3M; xyz:NVDA $340.7M; xyz:GOOGL $249.5M
 
 ## Perp DEX venues (CoinGecko)
-- Perp DEXs combined | 24h volume $23.31B (5.1% of all crypto derivatives volume) | OI $8.74B (7.9% of all OI) | volume vs yesterday -12.1% | vs 7-day avg +24.7%
-- Perp DEX ranking by 24h volume: #1 Hyperliquid $11.00B; #2 Variational $3.42B; #3 Lighter $2.79B; #4 Aster $1.96B; #5 EVEDEX $1.14B; #6 edgeX $625.1M; #7 Pacifica $515.9M; #8 GRVT $362.2M; #9 Lighter (Robinhood Chain) $317.3M; #10 Nado $306.8M
-- Perp DEX ranking by open interest: #1 Hyperliquid $5.15B; #2 Aster $856.7M; #3 EVEDEX $763.0M; #4 Variational $568.6M; #5 Lighter $348.8M; #6 edgeX $327.0M; #7 GRVT $263.8M; #8 Lighter (Robinhood Chain) $113.5M; #9 GMX (Solana) $82.2M; #10 dYdX $53.7M
-- GMX (Arbitrum) | perp venue | 24h volume $91.0M vs 7-day avg $42.6M (2.14x) | OI $29.4M (-11.4% vs yesterday) | also flagged 4 of last 7 days (first 2026-12-16)
+- Perp DEXs combined | 24h volume $15.68B (4.1% of all crypto derivatives volume) | OI $9.14B (8.1% of all OI) | volume vs yesterday -32.7% | vs 7-day avg -17.8%
+- Perp DEX ranking by 24h volume: #1 Hyperliquid $6.60B; #2 Lighter $2.37B; #3 Aster $1.59B; #4 Variational $1.39B; #5 EVEDEX $1.04B; #6 edgeX $564.3M; #7 Pacifica $477.5M; #8 GRVT $352.6M; #9 Lighter (Robinhood Chain) $315.5M; #10 ApeX Omni $314.3M
+- Perp DEX ranking by open interest: #1 Hyperliquid $5.52B; #2 Aster $820.4M; #3 EVEDEX $753.5M; #4 Variational $594.6M; #5 Lighter $367.8M; #6 edgeX $332.9M; #7 GRVT $272.2M; #8 Lighter (Robinhood Chain) $121.5M; #9 GMX (Solana) $80.1M; #10 dYdX $44.6M
 
 ## Flippenings (this week)
-- ether.fi Stake passed JustLend sTRX in TVL (protocols) this week: $2.97B vs $2.81B (a week ago $2.70B vs $2.77B)
-- Spark Liquidity Layer fell below 4 others in TVL (protocols) this week: Hyperliquid Earn, Falcon Finance, Spark Savings, Gauntlet
-- Falcon Finance passed Spark Savings in TVL (protocols) this week: $1.46B vs $1.42B (a week ago $1.34B vs $1.42B)
-- R25 passed Valos in TVL (RWA protocols) this week: $112.3M vs $106.8M (a week ago $102.6M vs $106.9M)
-- R25 passed Ember in TVL (RWA protocols) this week: $112.3M vs $106.4M (a week ago $102.6M vs $105.0M)
-- Frax USD passed USD AI in TVL (RWA protocols) this week: $86.9M vs $66.3M (a week ago $85.5M vs $97.4M)
-- Sky RWA passed USD AI in TVL (RWA protocols) this week: $79.3M vs $66.3M (a week ago $76.5M vs $97.4M)
+- SparkLend passed JustLend sTRX in TVL (protocols) this week: $2.92B vs $2.83B (a week ago $2.69B vs $2.77B)
+- Falcon Finance passed Spark Savings in TVL (protocols) this week: $1.46B vs $1.39B (a week ago $1.34B vs $1.41B)
+- R25 passed Theo Network thUSD in TVL (RWA protocols) this week: $130.0M vs $125.7M (a week ago $110.1M vs $127.7M)
+- Ember passed Valos in TVL (RWA protocols) this week: $110.4M vs $106.9M (a week ago $103.1M vs $106.7M)
+- Frax USD passed USD AI in TVL (RWA protocols) this week: $87.4M vs $61.7M (a week ago $85.5M vs $96.8M)
+- Sky RWA passed USD AI in TVL (RWA protocols) this week: $78.9M vs $61.7M (a week ago $79.2M vs $96.8M)
 - Defa By InvoiceMate passed Clearpool TPOOL in TVL (RWA protocols) this week: $12.3M vs $10.6M (a week ago $12.3M vs $12.7M)
-- Base passed Tron in TVL (chains) this week: $4.03B vs $3.99B (a week ago $3.68B vs $3.84B)
-- Stable passed OP Mainnet in TVL (chains) this week: $397.5M vs $374.1M (a week ago $341.2M vs $354.7M)
+- Base passed Solana in TVL (chains) this week: $4.19B vs $4.09B (a week ago $3.80B vs $3.91B)
+- Base passed Tron in TVL (chains) this week: $4.19B vs $4.03B (a week ago $3.80B vs $3.90B)
+- Anubis passed Bitcoin in TVL (chains) this week: $458.4M vs $446.9M (a week ago $447.3M vs $529.6M)
 
 ## New top-10 entries (this week)
-- SparkLend entered the top 10 protocols by TVL (now #10, $2.83B)
-- Frax USD entered the top 10 RWA protocols by TVL (now #10, $86.9M)
-- Polymarket US entered the top 10 protocols by weekly volume (now #9, $905.0M)
-- PumpSwap entered the top 10 protocols by weekly volume (now #10, $830.2M)
-- Sky Lending entered the top 10 protocols by weekly fees (now #10, $6.5M)
+- SparkLend entered the top 10 protocols by TVL (now #10, $2.92B)
+- Frax USD entered the top 10 RWA protocols by TVL (now #10, $87.4M)
+- Polymarket US entered the top 10 protocols by weekly volume (now #9, $915.8M)
+- PumpSwap entered the top 10 protocols by weekly volume (now #10, $867.5M)
+- Hyper Foundation HYPE Staking entered the top 10 protocols by weekly fees (now #10, $6.0M)
 - Collector Crypt entered the top 10 protocols by weekly revenue (now #8, $3.0M)
 
 ## Records
 - nothing crossed the thresholds
 
 ## Stablecoin yield shocks (pools $10M+)
-- sky-lending STUSDS on Ethereum | APY 50.0% → 31.3% (7d, -37% relative) | TVL $93.9M | https://defillama.com/yields/pool/9f71f0fd-cfac-54b1-865e-37338f481708
-- morpho-blue GPYUSDSE on Stable | APY 7.6% → 3.2% (7d, -58% relative) | TVL $167.0M | https://defillama.com/yields/pool/7fd83ff8-a794-53fc-8652-7453a856c2b9
-- hyperliquid-hlp USDC on Hyperliquid L1 | APY 3.6% → 7.9% (7d, +120% relative) | TVL $136.3M | https://defillama.com/yields/pool/c676790b-ba37-5aa8-9ccf-d9a533daafdc
-- curve-dex PYUSD-CRVUSD on Ethereum | APY 0.9% → 10.6% (7d, +1121% relative) | TVL $45.8M | https://defillama.com/yields/pool/93a073c9-0870-44a2-a5a6-d6091573be08
-- jupiter-lend USDC on Solana | APY 3.2% → 4.2% (7d, +33% relative) | TVL $380.2M | https://defillama.com/yields/pool/d783c8df-e2ed-44b4-8317-161ccc1b5f06
-- morpho-blue SENOUSDMAIN on Tempo | APY 3.6% → 0.0% (7d, -100% relative) | TVL $57.2M | https://defillama.com/yields/pool/4a1d1d0c-eceb-5afe-bc3c-39398586577a
-- kamino-lend USDG on Solana | APY 13.8% → 7.3% (7d, -47% relative) | TVL $26.6M | https://defillama.com/yields/pool/c21ad4e2-bec0-5aed-9588-fc3be164d7f8
-- veda BALANCEDUSDC on Ink | APY 2.7% → 6.5% (7d, +143% relative) | TVL $32.4M | https://defillama.com/yields/pool/8268c7b3-e45c-564c-852e-7d17722b2333
+- sky-lending STUSDS on Ethereum | APY 45.0% → 18.4% (7d, -59% relative) | TVL $107.4M | https://defillama.com/yields/pool/9f71f0fd-cfac-54b1-865e-37338f481708
+- centrifuge-protocol USAT on Ethereum | APY 3.6% → 6.3% (7d, +73% relative) | TVL $354.6M | https://defillama.com/yields/pool/246659c9-877b-5dcc-92c1-cbd7bfcf0d85
+- centrifuge-protocol USDC on Avalanche | APY 3.6% → 6.3% (7d, +73% relative) | TVL $265.5M | https://defillama.com/yields/pool/80359eae-ff65-4fa6-842d-c971dc2928de
+- morpho-blue GPYUSDSE on Stable | APY 7.1% → 3.2% (7d, -55% relative) | TVL $166.5M | https://defillama.com/yields/pool/7fd83ff8-a794-53fc-8652-7453a856c2b9
+- hyperliquid-hlp USDC on Hyperliquid L1 | APY 3.7% → 7.8% (7d, +111% relative) | TVL $137.0M | https://defillama.com/yields/pool/c676790b-ba37-5aa8-9ccf-d9a533daafdc
+- jupiter-lend USDC on Solana | APY 3.5% → 4.9% (7d, +41% relative) | TVL $367.9M | https://defillama.com/yields/pool/d783c8df-e2ed-44b4-8317-161ccc1b5f06
+- fluid-lending USDC on Ethereum | APY 6.6% → 4.1% (7d, -38% relative) | TVL $132.4M | https://defillama.com/yields/pool/4438dabc-7f0c-430b-8136-2722711ae663
+- morpho-blue SENOUSDMAIN on Tempo | APY 3.6% → 0.0% (7d, -100% relative) | TVL $58.0M | https://defillama.com/yields/pool/4a1d1d0c-eceb-5afe-bc3c-39398586577a
 
 ## Hacks (last 7 days, $1M+)
+- Paribu | $13.6M | Chiliz | 2026-12-22 | None | https://defillama.com/hacks
 - TAC Cross Chain Layer | $5.0M | TAC | 2026-12-21 | None | https://defillama.com/hacks
 - Doge.gay Bridge | $4.9M | Ethereum, BSC, Dogecoin | 2026-12-20 | Unbacked Cross-Chain Mint | https://defillama.com/hacks
 - DexFi Aggregator | $1.2M | Base, Arbitrum, Robinhood Chain | 2026-12-20 | Proxy Upgrade Hijack | https://defillama.com/hacks
 - EVAA Protocol | $1.2M | TON | 2026-12-19 | None | https://defillama.com/hacks
-- Gala Bridge | $4.6M | Ethereum | 2026-12-18 | None | https://defillama.com/hacks
 
 ## Funding raises (last 7 days, from defillama.com/raises)
-- Dec 16, 2026 | Coinflow | $42m | Strategic | Payments | HSG
-- Dec 18, 2026 | Sterling Labs | $30m | Seed | AI | Lightspeed Venture Partners, Ribbit Capital
-- Note: the page copy fetched was from 2026-12-22 06:55 UTC; its newest round was dated Dec 18, 2026, so rounds after that may be missing. No undisclosed rounds with a listed lead from the watch list were shown.
+(page copy retrieved 2026-12-24 07:01 UTC; newest round shown is Dec 22, 2026)
+[DEFI] Dec 22, 2026 | Variational | $100m | Series B | DeFi | Circle
+Dec 22, 2026 | VPERP | $15m | not shown | Trading | not shown
+Dec 18, 2026 | Sterling Labs | $30m | Seed | AI | Lightspeed Venture Partners, Ribbit Capital
 
 ## RWA.xyz headline (30d changes, from app.rwa.xyz)
-- Distributed asset value: $41.43B, ▲+2.57% from 30d ago
-- Represented asset value: $272.42B, ▼39.67% from 30d ago
-- Total asset holders: 6,157,564, ▲+4.57% from 30d ago
-- Total stablecoin value: $271.65B, ▼0.90% from 30d ago
-- RWA.xyz shows only 30-day changes; verify before posting any move over 15%.
+(page copy retrieved 2026-12-24 11:51 UTC; page shows no as-of date)
+Distributed asset value: $41.76B, +1.98% (30d)
+Represented asset value: $449.22B, -0.63% (30d)
+Total asset holders: 6,170,997, +4.11% (30d)
+Total stablecoin value: $270.74B, -1.34% (30d)
+RWA.xyz shows only 30-day changes; verify before posting any move over 15%.
 
 ## Not found / not covered
 - Bridge net flows (DeFiLlama paid endpoint; stablecoin supply by chain is the substitute)
-- Storage: 20 earlier daily snapshots found (NEW/also-flagged tags and venue changes use these)
+- Storage: 21 earlier daily snapshots found (NEW/also-flagged tags and venue changes use these)
